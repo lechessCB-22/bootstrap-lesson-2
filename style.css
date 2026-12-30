@@ -1,0 +1,21 @@
+* {
+    text-align: center;
+}
+.title{
+    text-transform: capitalize;
+}
+h2{
+    text-transform: capitalize;
+}
+hr{
+    border:2px solid orange;
+}
+blockquote{
+    margin: 10px;
+}
+blockquote p{
+    border-left: 3px solid orange;
+    display: inline;
+    text-align: left;
+    padding: 10px;
+}
